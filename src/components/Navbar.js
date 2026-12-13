@@ -61,9 +61,9 @@ const Navbar = () => {
         display: 'flex',
         alignItems: 'center',
         gap: '20px',
-        padding: '12px 30px',
+        padding: '12px 60px',
         backgroundColor: 'rgba(77, 12, 77, 0.95)',
-        borderRadius: '50px',
+        // borderRadius: '15px',
         boxShadow: '0 8px 30px rgba(136, 0, 194, 0.4)',
         position: 'fixed',
         top: '20px',
@@ -100,7 +100,7 @@ const Navbar = () => {
         left: '20px',
         right: 'auto',
         backgroundColor: 'rgba(77, 12, 77, 0.98)',
-        borderRadius: '20px',
+        // borderRadius: '20px',
         padding: '15px 25px',
         gap: '15px',
         boxShadow: '0 8px 30px rgba(136, 0, 194, 0.5)',
@@ -136,6 +136,7 @@ const Navbar = () => {
         return (
             <div style={panelStyle}>
                 <Link className="navbar-title" style={inlineTitleStyle} to="/">eliasvsimon</Link>
+                {/* <span style={inlineLinkStyle}>|</span> */}
                 <Link className="navbar-link" style={inlineLinkStyle} to="/">Home</Link>
                 <Link className="navbar-link" style={inlineLinkStyle} to="/games">Games</Link>
                 <Link className="navbar-link" style={inlineLinkStyle} to="/apps">Apps</Link>
